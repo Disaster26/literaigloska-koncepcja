@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow" data-podglad>
+<title>Logopeda Słupsk - Litera i Głoska, Konrad Spychalski</title>
+<meta name="description" content="Gabinet logopedyczny Litera i Głoska w Słupsku. Konsultacje i diagnoza w gabinecie oraz online, terapia jąkania metodą prof. Lilii Harutyunyan, wady wymowy, ORM, afazja, autyzm, mutyzm.">
+<meta name="theme-color" content="#000281">
+<link rel="icon" href="img/fav-48.png" sizes="48x48">
+<link rel="apple-touch-icon" href="img/logo-192.png">
+<link rel="preload" href="fonts/figtree-rdzen.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/hero-m-720.webp" imagesrcset="img/hero-m-720.webp 720w, img/hero-m-1080.webp 1080w" imagesizes="100vw" media="(max-width:760px)" fetchpriority="high">
+<link rel="preload" as="image" href="img/hero-1600.webp" imagesrcset="img/hero-960.webp 960w, img/hero-1600.webp 1600w, img/hero-2400.webp 2400w, img/hero-2600.webp 2600w" imagesizes="100vw" media="(min-width:761px)" fetchpriority="high">
+<style>
+@font-face{font-family:"Figtree";font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/figtree-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B7,U+00BB,U+00D3,U+00F3,U+2013,U+2018-2019,U+201C-201E,U+2022,U+2026}
+@font-face{font-family:"Figtree";font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/figtree-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+:root{--g:#000281;--g2:#00015c;--r:#ED0D0D;--r2:#c80808;--t:#14163a;--m:#4a4d68;--s:#F2F4FA;--l:#dfe3ef;--w:1180px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font:400 17px/1.6 "Figtree",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--t);background:#fff}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--g)}
+h1,h2,h3{line-height:1.15;margin:0;font-weight:700;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4.2vw,46px);color:var(--g)}
+p{margin:0 0 1em}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:8px;font-weight:700;font-size:17px;text-decoration:none;border:2px solid transparent;cursor:pointer;font-family:inherit;transition:background .2s,color .2s,border-color .2s}
+.btn-r{background:var(--r);color:#fff}.btn-r:hover{background:var(--r2)}
+.btn-w{border-color:rgba(255,255,255,.75);color:#fff}.btn-w:hover{background:#fff;color:var(--g)}
+.btn-g{background:var(--g);color:#fff}.btn-g:hover{background:var(--g2)}
+.btn svg{width:18px;height:18px;flex:none}
+
+/* znacznik z logo: pierścień + czerwony środek */
+.ring{display:inline-block;width:22px;height:22px;border-radius:50%;border:4px solid var(--g);position:relative;flex:none}
+.ring::after{content:"";position:absolute;inset:3px;border-radius:50%;background:var(--r)}
+
+/* nagłówek */
+.top{position:fixed;inset:0 0 auto;z-index:20;transition:background .25s,box-shadow .25s}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;max-width:1320px}
+.brand{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none;font-weight:700;font-size:20px;letter-spacing:-.01em}
+.brand img{width:48px;height:48px}
+.nav{display:flex;align-items:center;gap:28px}
+.nav a{color:#fff;text-decoration:none;font-weight:600;font-size:16px}
+.nav a:not(.btn):hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px;text-decoration-color:var(--r)}
+.nav .btn{min-height:44px;padding:0 18px;font-size:16px}
+.top::before{content:"";position:absolute;inset:0 0 -40px;z-index:-1;background:linear-gradient(180deg,rgba(0,1,60,.62),rgba(0,1,60,0));transition:opacity .25s;pointer-events:none}
+.top.on::before{opacity:0}
+.top.on{background:#fff;box-shadow:0 1px 0 var(--l)}
+.top.on .brand,.top.on .nav a:not(.btn){color:var(--g)}
+.burger{display:none;width:46px;height:46px;border:0;background:transparent;color:#fff;cursor:pointer;padding:0}
+.top.on .burger{color:var(--g)}
+.burger svg{width:28px;height:28px;margin:auto}
+
+/* pierwszy ekran */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--g2)}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero picture img{object-position:62% 50%}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(0,1,70,.9) 0%,rgba(0,2,110,.72) 38%,rgba(0,2,110,.18) 70%,rgba(0,2,110,0) 100%)}
+.hero .arc{position:absolute;z-index:1;left:-14vw;top:50%;width:min(92vh,900px);height:min(92vh,900px);transform:translateY(-50%);pointer-events:none}
+.hero .in{position:relative;z-index:2;width:100%;max-width:1320px;margin:0 auto;padding:110px 20px 64px}
+.hero h1{font-size:clamp(40px,5.6vw,76px);max-width:12.5em;line-height:1.05}
+.hero h1 span{display:block;font-size:.62em;font-weight:600;margin-bottom:.35em;opacity:.95}
+.hero .lead{font-size:clamp(17px,1.5vw,21px);max-width:34em;margin:22px 0 0;color:#eef0ff}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero .addr{margin-top:26px;font-size:15px;color:#dfe2ff;display:flex;align-items:center;gap:10px}
+.hero .addr .ring{width:16px;height:16px;border-width:3px;border-color:#fff}
+.hero .addr .ring::after{inset:2px}
+
+section{padding:clamp(64px,9vw,120px) 0}
+.intro{max-width:46em;color:var(--m);font-size:19px;margin-top:18px}
+
+/* oferta */
+.oferta-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 64px;margin-top:48px}
+.poz{display:flex;gap:18px;padding:26px 0;border-top:1px solid var(--l)}
+.poz .ring{margin-top:5px}
+.poz h3{font-size:22px;color:var(--t);margin-bottom:6px}
+.poz p{margin:0;color:var(--m)}
+.dla{margin-top:56px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:48px;align-items:center}
+.dla .foto{border-radius:12px;overflow:hidden;aspect-ratio:4/3}
+.dla .foto img{width:100%;height:100%;object-fit:cover}
+.dla h3{font-size:28px;color:var(--g);margin-bottom:14px}
+.dla p{color:var(--m)}
+
+/* o mnie */
+.omnie{background:var(--s)}
+.omnie .grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:64px;align-items:center}
+.portret{position:relative;width:min(100%,460px);aspect-ratio:1;margin:0 auto}
+.portret svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.portret .ph{position:absolute;inset:13%;border-radius:50%;overflow:hidden;border:6px solid var(--g)}
+.portret .ph img{width:100%;height:100%;object-fit:cover}
+.omnie h2 + p{margin-top:18px}
+.omnie p{color:var(--m)}
+.zasady{list-style:none;margin:26px 0 0;padding:0}
+.zasady li{display:flex;gap:14px;padding:12px 0;color:var(--t)}
+.zasady li::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--r);margin-top:9px;flex:none}
+.cytat{margin:34px 0 0;padding:0 0 0 22px;border-left:4px solid var(--r);font-size:20px;color:var(--g);font-weight:600}
+.cytat cite{display:block;font-style:normal;font-weight:400;font-size:15px;color:var(--m);margin-top:6px}
+
+/* galeria */
+.gal-head{display:flex;align-items:end;justify-content:space-between;gap:20px}
+.arrows{display:flex;gap:10px}
+.arrows button{width:52px;height:52px;border-radius:50%;border:2px solid var(--g);background:#fff;color:var(--g);cursor:pointer;display:grid;place-items:center}
+.arrows button:hover{background:var(--g);color:#fff}
+.arrows svg{width:20px;height:20px}
+.track{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:36px;padding:0 max(20px,calc((100vw - var(--w))/2 + 20px));scrollbar-width:none;cursor:grab;-webkit-overflow-scrolling:touch}
+.track::-webkit-scrollbar{display:none}
+.track.drag{cursor:grabbing;scroll-snap-type:none}
+.track figure{margin:0;flex:none;height:clamp(300px,36vw,460px);scroll-snap-align:start;border-radius:10px;overflow:hidden;background:var(--s)}
+.track img{height:100%;width:auto;user-select:none;-webkit-user-drag:none}
+
+/* artykuły - jedyna ciemna sekcja */
+.art{background:var(--g);color:#fff;position:relative;overflow:hidden}
+.art h2{color:#fff}
+.art .intro{color:#d9dcff}
+.art .arc2{position:absolute;right:-180px;top:-180px;width:520px;height:520px;pointer-events:none}
+.art .wrap{position:relative;z-index:1}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:48px}
+.card{background:#fff;color:var(--t);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;transition:transform .2s}
+.card:hover{transform:translateY(-4px)}
+.card .im{aspect-ratio:3/2;overflow:hidden;background:var(--s)}
+.card .im img{width:100%;height:100%;object-fit:cover}
+.card .tx{padding:22px 24px 26px;display:flex;flex-direction:column;flex:1}
+.card time{font-size:14px;color:var(--m)}
+.card h3{font-size:21px;margin:8px 0 10px;color:var(--g)}
+.card p{color:var(--m);font-size:16px;margin:0 0 18px}
+.card .more{margin-top:auto;font-weight:700;color:var(--r);display:flex;align-items:center;gap:8px}
+.art .all{margin-top:36px;color:#fff;font-size:16px}
+
+/* kontakt */
+.kontakt .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;margin-top:40px}
+.dane{display:grid;gap:22px}
+.dane div{display:flex;gap:16px}
+.dane .ring{margin-top:4px}
+.dane b{display:block;font-size:15px;color:var(--m);font-weight:600}
+.dane a,.dane span{font-size:20px;font-weight:700;color:var(--g);text-decoration:none}
+.dane small{display:block;color:var(--m);font-size:15px;margin-top:2px}
+.mapa{margin-top:30px;border-radius:12px;overflow:hidden;aspect-ratio:16/10;background:var(--s) url(img/ermax-700.webp) center/cover;position:relative}
+.mapa iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+form{background:var(--s);border-radius:12px;padding:30px}
+form h3{font-size:24px;color:var(--g);margin-bottom:18px}
+label{display:block;font-weight:600;font-size:15px;margin:14px 0 6px}
+input,textarea{width:100%;font:inherit;font-size:16px;padding:13px 14px;border:1.5px solid #c9cee0;border-radius:8px;background:#fff;color:var(--t)}
+input:focus,textarea:focus{outline:2px solid var(--g);outline-offset:1px;border-color:var(--g)}
+textarea{min-height:120px;resize:vertical}
+form .btn{margin-top:20px;width:100%}
+.ok{margin:14px 0 0;color:var(--g);font-weight:600}
+
+/* stopka */
+footer{background:var(--s);border-top:1px solid var(--l);padding:40px 0 30px;color:var(--m);font-size:15px}
+footer .row{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:center}
+footer .brand{color:var(--g)}
+footer a{color:var(--m)}
+footer .bot{margin-top:24px;padding-top:20px;border-top:1px solid var(--l);display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
+
+@media (max-width:980px){
+ .nav{position:fixed;inset:76px 0 auto;background:#fff;flex-direction:column;align-items:stretch;gap:0;padding:8px 20px 20px;box-shadow:0 10px 20px rgba(0,2,90,.12);display:none}
+ .nav.open{display:flex}
+ .nav a,.top .nav a:not(.btn){color:var(--g);padding:14px 0;border-bottom:1px solid var(--l);font-size:18px}
+ .nav .btn{margin-top:14px;border:0;color:#fff!important}
+ .burger{display:grid}
+ .oferta-grid{grid-template-columns:1fr}
+ .dla,.omnie .grid,.kontakt .grid{grid-template-columns:1fr}
+ .cards{grid-template-columns:1fr;max-width:560px}
+}
+@media (max-width:760px){
+ body{font-size:16px}
+ .top .wrap{height:64px}
+ .nav{inset:64px 0 auto}
+ .brand{font-size:18px}.brand img{width:40px;height:40px}
+ .hero{align-items:flex-end}
+ .hero::before{background:linear-gradient(180deg,rgba(0,1,70,.25) 0%,rgba(0,1,70,.55) 35%,rgba(0,1,80,.92) 72%,rgba(0,1,80,.96) 100%)}
+ .hero picture img{object-position:50% 20%}
+ .hero .in{padding:96px 20px 32px}
+ .hero h1{font-size:clamp(32px,9.4vw,44px)}
+ .hero .lead{margin-top:16px;font-size:16px}
+ .hero .cta{margin-top:24px}
+ .hero .cta .btn{flex:1 1 100%}
+ .hero .addr{margin-top:18px;font-size:14px}
+ .hero .arc{left:-60vw;top:34%;width:130vw;height:130vw}
+ .hero .arc .dot{display:none}
+ .intro{font-size:17px}
+ .poz h3{font-size:20px}
+ .gal-head .arrows{display:none}
+ .art .arc2{right:-130px;top:-150px;width:280px;height:280px}
+ form{padding:22px}
+ .dane a,.dane span{font-size:18px}
+}
+@media (max-width:760px) and (max-height:700px){
+ .hero .in{padding-top:80px;padding-bottom:22px}
+ .hero h1{font-size:31px}
+ .hero h1 span{margin-bottom:.25em}
+ .hero .lead{margin-top:12px;font-size:15.5px;line-height:1.5}
+ .hero .cta{margin-top:24px;gap:10px}
+ .hero .cta .btn{min-height:48px}
+ .hero .addr{display:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
+</style>
+<style>
+.wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
+.wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
+.wylinka-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.wylinka-badge svg{width:18px;height:18px;flex:none;overflow:visible}
+.wylinka-badge b{font-weight:600}
+.wylinka-badge .wy-old{opacity:.45;transform-origin:40px 30px;transition:transform .32s cubic-bezier(.3,.7,.4,1),opacity .32s ease-out}
+.wylinka-badge .wy-pod{opacity:0;transition:opacity .2s ease-out .08s}
+.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
+.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
+@media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
+</style>
+</head>
+<body>
+
+<header class="top" id="top">
+ <div class="wrap">
+  <a class="brand" href="#"><img src="img/logo-96.webp" srcset="img/logo-96.webp 1x, img/logo-192.webp 2x" width="48" height="48" alt="Logo Litera i Głoska">Litera i Głoska</a>
+  <nav class="nav" id="nav">
+   <a href="#oferta">Oferta</a>
+   <a href="#o-mnie">O mnie</a>
+   <a href="#galeria">Galeria</a>
+   <a href="#artykuly">Artykuły</a>
+   <a href="#kontakt">Kontakt</a>
+   <a class="btn btn-r" href="tel:+48660762179">660 762 179</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+</header>
+
+<main>
+<section class="hero" style="padding:0">
+ <picture>
+  <source media="(max-width:760px)" srcset="img/hero-m-720.webp 720w, img/hero-m-1080.webp 1080w" sizes="100vw">
+  <img src="img/hero-1600.webp" srcset="img/hero-960.webp 960w, img/hero-1600.webp 1600w, img/hero-2400.webp 2400w, img/hero-2600.webp 2600w" sizes="100vw" width="2600" height="1625" alt="Kolorowe magnetyczne litery na tablicy w gabinecie logopedycznym" fetchpriority="high">
+ </picture>
+ <svg class="arc" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="96" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width=".7"/><circle cx="100" cy="100" r="86" fill="none" stroke="#fff" stroke-opacity=".14" stroke-width=".4"/><circle class="dot" cx="100" cy="196" r="3" fill="#ED0D0D"/></svg>
+ <div class="in">
+  <h1><span>Logopeda w Słupsku</span>Od głoski do swobodnej rozmowy</h1>
+  <p class="lead">Konsultacje i diagnoza logopedyczna w gabinecie oraz online. Terapia jąkania metodą prof. Lilii Harutyunyan, wady wymowy, opóźniony rozwój mowy, afazja, autyzm i mutyzm. Dla dzieci, młodzieży i dorosłych.</p>
+  <div class="cta">
+   <a class="btn btn-r" href="tel:+48660762179"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5h2.6l1.4 4-2 1.3a12 12 0 0 0 6.6 6.6l1.3-2 4 1.4v2.6a2 2 0 0 1-2.1 2A16.5 16.5 0 0 1 4.6 5.6a2 2 0 0 1 2-2.1z"/></svg>Umów konsultację</a>
+   <a class="btn btn-w" href="#oferta">W czym pomagam</a>
+  </div>
+  <p class="addr"><span class="ring"></span>ul. Przemysłowa 35, Słupsk (Biurowiec ERMAX) i online</p>
+ </div>
+</section>
+
+<section id="oferta">
+ <div class="wrap">
+  <h2>W czym pomagam</h2>
+  <p class="intro">Program terapii układam dla konkretnej osoby: pod jej trudność, tempo pracy, wiek i samopoczucie. Wczesna interwencja skraca czas terapii i zwiększa jej skuteczność.</p>
+  <div class="oferta-grid">
+   <div class="poz"><span class="ring"></span><div><h3>Konsultacja logopedyczna</h3><p>Pierwsze spotkanie w gabinecie w Słupsku albo online. Rozmowa o tym, co niepokoi, i plan dalszych kroków.</p></div></div>
+   <div class="poz"><span class="ring"></span><div><h3>Diagnoza logopedyczna</h3><p>Dokładne sprawdzenie mowy, wymowy i komunikacji, na podstawie którego powstaje indywidualny program terapii.</p></div></div>
+   <div class="poz"><span class="ring"></span><div><h3>Terapia jąkania</h3><p>Metodą prof. Lilii Harutyunyan: miękki start wypowiedzi, oddech, rozluźnienie i praca ze stresem w rozmowie.</p></div></div>
+   <div class="poz"><span class="ring"></span><div><h3>Wady wymowy</h3><p>Sygmatyzm i inne zaburzenia artykulacji. Ćwiczenia od najłatwiejszych do trudniejszych, w formie zabawy u dzieci.</p></div></div>
+   <div class="poz"><span class="ring"></span><div><h3>Opóźniony rozwój mowy</h3><p>Stymulacja mowy u dzieci z ORM, z aktywnym udziałem rodziców w codziennych ćwiczeniach w domu.</p></div></div>
+   <div class="poz"><span class="ring"></span><div><h3>Afazja, autyzm, mutyzm</h3><p>Terapia mowy po udarach i urazach, przy autyzmie, mutyzmie i w niepełnosprawności.</p></div></div>
+  </div>
+  <div class="dla">
+   <div class="foto"><img src="img/karta-700.webp" srcset="img/karta-700.webp 700w, img/karta-1400.webp 1400w" sizes="(max-width:980px) 100vw, 480px" width="1400" height="1050" loading="lazy" alt="Ćwiczenie z kartą obrazkową podczas zajęć"></div>
+   <div>
+    <h3>Dla dzieci, młodzieży i dorosłych</h3>
+    <p>Na zajęciach z dziećmi wychodzę poza schematy i dopasowuję formę pracy do wieku. Im bezpieczniej i swobodniej czuje się dziecko, tym lepsze efekty terapii, a im bardziej ćwiczenia kojarzą się z zabawą, tym większe zaangażowanie.</p>
+    <p>W terapii bardzo pomaga bliska osoba: mama, tata, rodzeństwo albo przyjaciel. W terapii jąkania u dzieci rodzic jest najważniejszym partnerem terapeuty. Dorośli mogą też przychodzić samodzielnie.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="omnie" id="o-mnie">
+ <div class="wrap grid">
+  <div class="portret">
+   <svg viewBox="0 0 400 400" aria-hidden="true">
+    <defs><path id="krag" d="M200,200 m-182,0 a182,182 0 1,1 364,0 a182,182 0 1,1 -364,0"/></defs>
+    <circle cx="200" cy="200" r="196" fill="#000281"/>
+    <text font-family="Figtree,sans-serif" font-size="25" font-weight="700" fill="#fff" letter-spacing="3"><textPath href="#krag" startOffset="0">litera i głoska • logopeda Konrad Spychalski • Słupsk •</textPath></text>
+    <circle cx="200" cy="391" r="5" fill="#ED0D0D"/>
+   </svg>
+   <div class="ph"><img src="img/konrad-500.webp" srcset="img/konrad-500.webp 500w, img/konrad-900.webp 900w" sizes="(max-width:760px) 70vw, 340px" width="900" height="900" loading="lazy" alt="Konrad Spychalski, logopeda"></div>
+  </div>
+  <div>
+   <h2>Konrad Spychalski, logopeda</h2>
+   <p>Prowadzę gabinet Litera i Głoska w Słupsku. Pracuję z dziećmi, młodzieżą szkolną i dorosłymi, w gabinecie i online. Inaczej pracuję z przedszkolakiem, inaczej z uczniem, a inaczej z dorosłym, który boi się rozmowy telefonicznej.</p>
+   <p>W terapii trzymam się trzech zasad:</p>
+   <ul class="zasady">
+    <li>Aktywny i świadomy udział. Pacjent rozumie, po co ćwiczy, i czuje taką potrzebę.</li>
+    <li>Systematyczność. Kolejny etap zaczynamy dopiero po utrwaleniu poprzedniego.</li>
+    <li>Stopniowanie trudności. Zaczynamy od ćwiczeń najłatwiejszych dla danej osoby.</li>
+   </ul>
+   <blockquote class="cytat">Kiedy nie jesteśmy już w stanie zmienić sytuacji, jesteśmy zmuszeni do zmiany siebie.<cite>Viktor Frankl</cite></blockquote>
+  </div>
+ </div>
+</section>
+
+<section id="galeria">
+ <div class="wrap gal-head">
+  <div>
+   <h2>Gabinet i zajęcia</h2>
+   <p class="intro">Gabinet w Biurowcu ERMAX przy ul. Przemysłowej 35, II piętro, pokój nr 8. Na miejscu monitorowany parking.</p>
+  </div>
+  <div class="arrows"><button type="button" data-k="-1" aria-label="Poprzednie zdjęcia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-k="1" aria-label="Następne zdjęcia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button></div>
+ </div>
+ <div class="track" id="track">
+  <figure><img src="img/gabinet-700.webp" srcset="img/gabinet-700.webp 700w, img/gabinet-1400.webp 1400w" sizes="(max-width:760px) 400px, 620px" width="1400" height="1050" loading="lazy" alt="Gabinet logopedyczny Litera i Głoska"></figure>
+  <figure><img src="img/tablica-700.webp" srcset="img/tablica-700.webp 700w, img/tablica-933.webp 933w" sizes="(max-width:760px) 200px, 310px" width="933" height="1400" loading="lazy" alt="Rysunek twarzy z podpisanymi wyrazami na tablicy"></figure>
+  <figure><img src="img/gabinet2-700.webp" srcset="img/gabinet2-700.webp 700w, img/gabinet2-1050.webp 1050w" sizes="(max-width:760px) 230px, 345px" width="1050" height="1400" loading="lazy" alt="Wnętrze gabinetu z tablicą i biurkiem"></figure>
+  <figure><img src="img/las-700.webp" srcset="img/las-700.webp 700w, img/las-933.webp 933w" sizes="(max-width:760px) 200px, 310px" width="933" height="1400" loading="lazy" alt="Pomoc do zajęć: las z sową i wiewiórką"></figure>
+  <figure><img src="img/karta-700.webp" srcset="img/karta-700.webp 700w, img/karta-1400.webp 1400w" sizes="(max-width:760px) 400px, 620px" width="1400" height="1050" loading="lazy" alt="Karta obrazkowa ze zwierzętami podczas ćwiczeń"></figure>
+  <figure><img src="img/szymon-700.webp" srcset="img/szymon-700.webp 700w, img/szymon-933.webp 933w" sizes="(max-width:760px) 200px, 310px" width="933" height="1400" loading="lazy" alt="Imię dziecka napisane literami podczas zajęć"></figure>
+  <figure><img src="img/litery-700.webp" srcset="img/litery-700.webp 700w, img/litery-933.webp 933w" sizes="(max-width:760px) 200px, 310px" width="933" height="1400" loading="lazy" alt="Magnetyczne litery i wyrazy na tablicy"></figure>
+  <figure><img src="img/dino-1089.webp" width="1089" height="948" loading="lazy" alt="Chłopiec przy rysunku kredą"></figure>
+  <figure><img src="img/ermax-700.webp" srcset="img/ermax-700.webp 700w, img/ermax-1400.webp 1400w" sizes="(max-width:760px) 400px, 620px" width="1400" height="1050" loading="lazy" alt="Biurowiec ERMAX przy ul. Przemysłowej 35 w Słupsku"></figure>
+ </div>
+</section>
+
+<section class="art" id="artykuly">
+ <svg class="arc2" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="96" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="1"/><circle cx="100" cy="100" r="60" fill="#ED0D0D" fill-opacity=".9"/></svg>
+ <div class="wrap">
+  <h2>Artykuły z Bagna Shreka</h2>
+  <p class="intro">Porady dla rodziców i osób jąkających się, opisy zaburzeń mowy i bajki logopedyczne do czytania z dzieckiem.</p>
+  <div class="cards">
+   <a class="card" href="https://literaigloska.pl/2025/05/17/509/" rel="noopener">
+    <div class="im"><img src="img/a-rozmowa-648.webp" width="648" height="648" loading="lazy" alt=""></div>
+    <div class="tx"><time datetime="2025-05-17">17 maja 2025</time><h3>Jak rozmawiać z osobą jąkającą się</h3><p>Dla osoby jąkającej się wiele zależy od słuchacza. Kilka prostych wskazówek, jak stworzyć w rozmowie wspierającą atmosferę.</p><span class="more">Czytaj artykuł <span class="ring" style="width:14px;height:14px;border-width:3px"></span></span></div>
+   </a>
+   <a class="card" href="https://literaigloska.pl/2024/01/05/kiedy-isc-z-dzieckiem-doswiadczajacym-jakania-do-specjalisty/" rel="noopener">
+    <div class="im"><img src="img/a-kiedy-640.webp" srcset="img/a-kiedy-640.webp 640w, img/a-kiedy-960.webp 960w" sizes="(max-width:980px) 100vw, 380px" width="1050" height="1050" loading="lazy" alt=""></div>
+    <div class="tx"><time datetime="2024-01-05">5 stycznia 2024</time><h3>Kiedy iść z dzieckiem doświadczającym jąkania do specjalisty?</h3><p>Lista sygnałów, przy których warto umówić konsultację: powtarzanie sylab, napięcie przy mówieniu, wycofywanie się z rozmowy.</p><span class="more">Czytaj artykuł <span class="ring" style="width:14px;height:14px;border-width:3px"></span></span></div>
+   </a>
+   <a class="card" href="https://literaigloska.pl/2025/05/18/afazja-motoryczna-afazja-ruchowa-przyczyny-objawy-postepowanie-terapeutyczne-2/" rel="noopener">
+    <div class="im"><img src="img/a-afazja-640.webp" srcset="img/a-afazja-640.webp 640w, img/a-afazja-960.webp 960w" sizes="(max-width:980px) 100vw, 380px" width="1578" height="1578" loading="lazy" alt=""></div>
+    <div class="tx"><time datetime="2025-05-18">18 maja 2025</time><h3>Afazja motoryczna: przyczyny, objawy, terapia</h3><p>Czym jest afazja ruchowa, skąd się bierze najczęściej po udarze lub urazie i jak wygląda postępowanie terapeutyczne.</p><span class="more">Czytaj artykuł <span class="ring" style="width:14px;height:14px;border-width:3px"></span></span></div>
+   </a>
+  </div>
+  <p class="all">Na blogu także: opóźniony rozwój mowy (ORM), mutyzm selektywny, różnice między giełkotem a jąkaniem, Bajka o Rysiu Radosiu i Szumiącym Lesie.</p>
+ </div>
+</section>
+
+<section class="kontakt" id="kontakt">
+ <div class="wrap">
+  <h2>Umów konsultację</h2>
+  <p class="intro">Najszybciej telefonicznie. Można też napisać, odpowiem i zaproponuję termin w gabinecie albo online.</p>
+  <div class="grid">
+   <div>
+    <div class="dane">
+     <div><span class="ring"></span><p style="margin:0"><b>Telefon</b><a href="tel:+48660762179">660 762 179</a></p></div>
+     <div><span class="ring"></span><p style="margin:0"><b>E-mail</b><a href="mailto:kontakt@literaigloska.pl">kontakt@literaigloska.pl</a></p></div>
+     <div><span class="ring"></span><p style="margin:0"><b>Gabinet</b><span>ul. Przemysłowa 35, Słupsk</span><small>Budynek nr 2, II piętro, pokój nr 8 (Biurowiec ERMAX, monitorowany parking)</small></p></div>
+    </div>
+    <div class="mapa" id="mapa" data-src="https://www.google.com/maps?q=Przemys%C5%82owa+35,+76-200+S%C5%82upsk&amp;output=embed"></div>
+   </div>
+   <form id="form" novalidate>
+    <h3>Napisz wiadomość</h3>
+    <label for="f1">Imię</label><input id="f1" name="imie" autocomplete="name">
+    <label for="f2">Telefon lub e-mail</label><input id="f2" name="kontakt" autocomplete="email">
+    <label for="f3">W czym mogę pomóc?</label><textarea id="f3" name="wiadomosc"></textarea>
+    <button class="btn btn-g" type="submit">Wyślij wiadomość</button>
+    <p class="ok" id="ok" hidden>To podgląd strony, formularz zacznie wysyłać wiadomości po wdrożeniu.</p>
+   </form>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="row">
+   <a class="brand" href="#"><img src="img/logo-96.webp" width="40" height="40" alt="" loading="lazy" style="width:40px;height:40px">Litera i Głoska</a>
+   <span>Konrad Spychalski, logopeda<br>ul. Przemysłowa 35, 76-200 Słupsk</span>
+   <span><a href="tel:+48660762179">660 762 179</a><br><a href="mailto:kontakt@literaigloska.pl">kontakt@literaigloska.pl</a></span>
+  </div>
+  <div class="bot">
+   <span>© 2026 Litera i Głoska · <a href="#">Polityka prywatności</a></span>
+   <a class="wylinka-badge" href="https://wylinka.pl/?utm_source=literaigloska.pl&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a>
+  </div>
+ </div>
+</footer>
+
+<script>
+(function(){
+ var top=document.getElementById('top'),nav=document.getElementById('nav'),bg=document.getElementById('burger');
+ function sc(){top.classList.toggle('on',scrollY>40||nav.classList.contains('open'))}
+ addEventListener('scroll',sc,{passive:true});sc();
+ bg.addEventListener('click',function(){var o=nav.classList.toggle('open');bg.setAttribute('aria-expanded',o);sc()});
+ nav.addEventListener('click',function(e){if(e.target.tagName==='A'){nav.classList.remove('open');bg.setAttribute('aria-expanded','false');sc()}});
+ var tr=document.getElementById('track');
+ document.querySelectorAll('.arrows button').forEach(function(b){b.addEventListener('click',function(){tr.scrollBy({left:b.dataset.k*tr.clientWidth*.7,behavior:'smooth'})})});
+ var d=false,x0=0,s0=0,mv=0;
+ tr.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse')return;d=true;mv=0;x0=e.clientX;s0=tr.scrollLeft;tr.classList.add('drag')});
+ addEventListener('pointermove',function(e){if(!d)return;mv=Math.abs(e.clientX-x0);tr.scrollLeft=s0-(e.clientX-x0)});
+ addEventListener('pointerup',function(){if(!d)return;d=false;tr.classList.remove('drag')});
+ var m=document.getElementById('mapa');
+ if('IntersectionObserver' in window){new IntersectionObserver(function(en,o){if(en[0].isIntersecting){var f=document.createElement('iframe');f.src=m.dataset.src;f.title='Mapa dojazdu';f.loading='lazy';m.appendChild(f);o.disconnect()}},{rootMargin:'300px'}).observe(m)}
+ document.getElementById('form').addEventListener('submit',function(e){e.preventDefault();document.getElementById('ok').hidden=false});
+})();
+</script>
+</body>
+</html>
