@@ -123,7 +123,7 @@ section{padding:clamp(64px,9vw,120px) 0}
 .card .im{aspect-ratio:3/2;overflow:hidden;background:var(--s)}
 .card .im img{width:100%;height:100%;object-fit:cover}
 .card .tx{padding:22px 24px 26px;display:flex;flex-direction:column;flex:1}
-.card time{font-size:14px;color:var(--m)}
+.card time,.card .kat{font-size:14px;color:var(--m)}
 .card h3{font-size:21px;margin:8px 0 10px;color:var(--g)}
 .card p{color:var(--m);font-size:16px;margin:0 0 18px}
 .card .more{margin-top:auto;font-weight:700;color:var(--r);display:flex;align-items:center;gap:8px}
@@ -379,6 +379,15 @@ label small{font-weight:400;color:var(--m)}
  .mapa{aspect-ratio:4/3}
  .hero .cta .btn{font-size:16px}
 }
+/* materiały do pobrania */
+.mat-lista{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.mat,.mat-pusto{display:flex;align-items:center;gap:22px;padding:24px 26px;border:1px solid #e3e5f2;border-radius:18px;background:#fff}
+.mat div,.mat-pusto div{flex:1}
+.mat h2,.mat-pusto h2{font-size:1.25rem;margin:0 0 6px}
+.mat p,.mat-pusto p{margin:0;color:var(--m)}
+.mat-ik{flex:none;width:58px;height:70px;border-radius:10px;background:#ED0D0D;color:#fff;display:grid;place-items:center;font-weight:800;font-size:15px;letter-spacing:.5px}
+.mat .btn small{font-weight:500;opacity:.8}
+@media (max-width:640px){.mat{flex-wrap:wrap}.mat .btn{width:100%;justify-content:center}}
 
 </style>
 <style>
@@ -399,10 +408,11 @@ label small{font-weight:400;color:var(--m)}
  <div class="wrap">
   <a class="brand" href="../index.html"><img src="../img/logo-96.webp" srcset="../img/logo-96.webp 1x, ../img/logo-192.webp 2x" width="48" height="48" alt="Logo Litera i Głoska">Litera i Głoska</a>
   <nav class="nav" id="nav" aria-label="Menu główne">
-   <div class="dd akt"><a href="../oferta/">Oferta</a><button class="dd-t" type="button" aria-expanded="false" aria-label="Pokaż usługi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="dd-m"><a href="../oferta/konsultacja-logopedyczna.html">Konsultacja logopedyczna</a><a href="../oferta/diagnoza-logopedyczna.html">Diagnoza logopedyczna</a><a href="../oferta/terapia-jakania.html" aria-current="page">Terapia jąkania</a><a href="../oferta/wady-wymowy.html">Wady wymowy</a><a href="../oferta/opozniony-rozwoj-mowy.html">Opóźniony rozwój mowy</a><a href="../oferta/afazja.html">Afazja</a><a href="../oferta/autyzm.html">Autyzm</a><a href="../oferta/mutyzm.html">Mutyzm</a><a href="../oferta/terapia-mowy-w-niepelnosprawnosci.html">Terapia mowy w niepełnosprawności</a></div></div>
+   <div class="dd akt"><a href="../oferta/">Oferta</a><button class="dd-t" type="button" aria-expanded="false" aria-label="Pokaż usługi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="dd-m"><a href="../oferta/konsultacja-logopedyczna.html">Konsultacja logopedyczna</a><a href="../oferta/diagnoza-logopedyczna.html">Diagnoza logopedyczna</a><a href="../oferta/terapia-jakania.html" aria-current="page">Terapia jąkania</a><a href="../oferta/sygmatyzm.html">Sygmatyzm</a><a href="../oferta/opozniony-rozwoj-mowy.html">Opóźniony rozwój mowy</a><a href="../oferta/afazja.html">Afazja</a><a href="../oferta/autyzm.html">Autyzm</a><a href="../oferta/mutyzm.html">Mutyzm</a><a href="../oferta/terapia-mowy-w-niepelnosprawnosci.html">Terapia mowy w niepełnosprawności</a></div></div>
    <a href="../o-mnie.html">O mnie</a>
    <a href="../galeria.html">Galeria</a>
    <a href="../artykuly/">Artykuły</a>
+   <a href="../materialy.html">Materiały do pobrania</a>
    <a href="../kontakt.html">Kontakt</a>
    <a class="btn btn-r" href="tel:+48660762179"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5h2.6l1.4 4-2 1.3a12 12 0 0 0 6.6 6.6l1.3-2 4 1.4v2.6a2 2 0 0 1-2.1 2A16.5 16.5 0 0 1 4.6 5.6a2 2 0 0 1 2-2.1z"/></svg>660 762 179</a>
   </nav>
@@ -419,9 +429,9 @@ label small{font-weight:400;color:var(--m)}
   </div>
   <div class="pkolo">
    <svg viewBox="0 0 400 400" aria-hidden="true">
-    <defs><path id="kr-k-jakanie" d="M200,200 m-182,0 a182,182 0 1,1 364,0 a182,182 0 1,1 -364,0"/></defs>
+    <defs><path id="kr-k-jakanie" d="M200,200 m-167,0 a167,167 0 1,1 334,0 a167,167 0 1,1 -334,0"/></defs>
     <circle cx="200" cy="200" r="196" fill="#ED0D0D"/><circle cx="200" cy="200" r="196" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1"/>
-    <text font-family="Figtree,sans-serif" font-size="24" font-weight="700" fill="#fff" letter-spacing="3"><textPath href="#kr-k-jakanie" startOffset="0" textLength="1120" lengthAdjust="spacing">terapia jąkania • płynna rozmowa • litera i głoska • Słupsk •</textPath></text>
+    <text font-family="Figtree,sans-serif" font-size="24" font-weight="700" fill="#fff" letter-spacing="3"><textPath href="#kr-k-jakanie" startOffset="0" textLength="1030" lengthAdjust="spacing">terapia jąkania • płynna rozmowa • litera i głoska • Słupsk •</textPath></text>
     <circle cx="200" cy="391" r="5" fill="#fff"/>
    </svg>
    <div class="ph"><img src="../img/k-jakanie-480.webp" srcset="../img/k-jakanie-480.webp 480w, ../img/k-jakanie-900.webp 900w" sizes="(max-width:760px) 132px, 360px" width="900" height="900" alt="" fetchpriority="high"></div>
@@ -457,7 +467,7 @@ label small{font-weight:400;color:var(--m)}
    </div>
    <nav class="bok-m" aria-label="Usługi">
     <h2>Oferta</h2>
-    <ul><li><a href="konsultacja-logopedyczna.html">Konsultacja logopedyczna</a></li><li><a href="diagnoza-logopedyczna.html">Diagnoza logopedyczna</a></li><li><a href="terapia-jakania.html" aria-current="page">Terapia jąkania</a></li><li><a href="wady-wymowy.html">Wady wymowy</a></li><li><a href="opozniony-rozwoj-mowy.html">Opóźniony rozwój mowy</a></li><li><a href="afazja.html">Afazja</a></li><li><a href="autyzm.html">Autyzm</a></li><li><a href="mutyzm.html">Mutyzm</a></li><li><a href="terapia-mowy-w-niepelnosprawnosci.html">Terapia mowy w niepełnosprawności</a></li></ul>
+    <ul><li><a href="konsultacja-logopedyczna.html">Konsultacja logopedyczna</a></li><li><a href="diagnoza-logopedyczna.html">Diagnoza logopedyczna</a></li><li><a href="terapia-jakania.html" aria-current="page">Terapia jąkania</a></li><li><a href="sygmatyzm.html">Sygmatyzm</a></li><li><a href="opozniony-rozwoj-mowy.html">Opóźniony rozwój mowy</a></li><li><a href="afazja.html">Afazja</a></li><li><a href="autyzm.html">Autyzm</a></li><li><a href="mutyzm.html">Mutyzm</a></li><li><a href="terapia-mowy-w-niepelnosprawnosci.html">Terapia mowy w niepełnosprawności</a></li></ul>
    </nav>
   </aside>
  </div>
@@ -465,7 +475,7 @@ label small{font-weight:400;color:var(--m)}
 <section class="szary">
  <div class="wrap">
   <h2>Warto przeczytać</h2>
-  <div class="cards"><a class="card" href="../artykuly/jak-rozmawiac-z-osoba-jakajaca-sie.html"><div class="im"><img src="../img/w-509-480.webp" srcset="../img/w-509-480.webp 480w" sizes="(max-width:980px) 100vw, 380px" width="480" height="480" loading="lazy" alt=""></div><div class="tx"><time datetime="2025-05-17">17 maja 2025</time><h3>Jak rozmawiać z osobą jąkającą się</h3><p>Na pierwszy rzut oka może się wydawać, że pokonanie jąkania jest łatwe, ale wcale tak nie jest. Dla osoby jąkającej się wiele zależy od słuchacza…</p><span class="more">Czytaj artykuł <span class="ring sm"></span></span></div></a><a class="card" href="../artykuly/pomoc-w-jakaniu.html"><div class="im"><img src="../img/w-333-480.webp" srcset="../img/w-333-480.webp 480w, ../img/w-333-900.webp 900w" sizes="(max-width:980px) 100vw, 380px" width="900" height="900" loading="lazy" alt=""></div><div class="tx"><time datetime="2023-08-16">16 sierpnia 2023</time><h3>Pomoc w jąkaniu</h3><p>I. Wytyczne ASHA dotyczące diagnozy i potrzeby podjęcia interwencji u dzieci z niepłynnością mówienia w wieku przedszkolnym jąkanie pojawiło się i…</p><span class="more">Czytaj artykuł <span class="ring sm"></span></span></div></a><a class="card" href="../artykuly/roznice-miedzy-gielkotem-a-jakaniem.html"><div class="im"><img src="../img/w-273-480.webp" srcset="../img/w-273-480.webp 480w, ../img/w-273-900.webp 900w" sizes="(max-width:980px) 100vw, 380px" width="900" height="900" loading="lazy" alt=""></div><div class="tx"><time datetime="2023-04-16">16 kwietnia 2023</time><h3>Różnice między giełkotem a jąkaniem</h3><p>Zaburzenia płynności mówienia. Różnice między giełkotem a jąkaniem. Jąkanie to zaburzenie mowy charakteryzujące się częstymi powtórzeniami lub…</p><span class="more">Czytaj artykuł <span class="ring sm"></span></span></div></a></div>
+  <div class="cards"><a class="card" href="../artykuly/jak-rozmawiac-z-osoba-jakajaca-sie.html"><div class="im"><img src="../img/w-509-480.webp" srcset="../img/w-509-480.webp 480w" sizes="(max-width:980px) 100vw, 380px" width="480" height="480" loading="lazy" alt=""></div><div class="tx"><span class="kat">Artykuł</span><h3>Jak rozmawiać z osobą jąkającą się</h3><p>Na pierwszy rzut oka może się wydawać, że pokonanie jąkania jest łatwe, ale wcale tak nie jest. Dla osoby jąkającej się wiele zależy od słuchacza…</p><span class="more">Czytaj artykuł <span class="ring sm"></span></span></div></a><a class="card" href="../artykuly/pomoc-w-jakaniu.html"><div class="im"><img src="../img/w-333-480.webp" srcset="../img/w-333-480.webp 480w, ../img/w-333-900.webp 900w" sizes="(max-width:980px) 100vw, 380px" width="900" height="900" loading="lazy" alt=""></div><div class="tx"><span class="kat">Artykuł</span><h3>Pomoc w jąkaniu</h3><p>I. Wytyczne ASHA dotyczące diagnozy i potrzeby podjęcia interwencji u dzieci z niepłynnością mówienia w wieku przedszkolnym jąkanie pojawiło się i…</p><span class="more">Czytaj artykuł <span class="ring sm"></span></span></div></a><a class="card" href="../artykuly/roznice-miedzy-gielkotem-a-jakaniem.html"><div class="im"><img src="../img/w-273-480.webp" srcset="../img/w-273-480.webp 480w, ../img/w-273-900.webp 900w" sizes="(max-width:980px) 100vw, 380px" width="900" height="900" loading="lazy" alt=""></div><div class="tx"><span class="kat">Artykuł</span><h3>Różnice między giełkotem a jąkaniem</h3><p>Zaburzenia płynności mówienia. Różnice między giełkotem a jąkaniem. Jąkanie to zaburzenie mowy charakteryzujące się częstymi powtórzeniami lub…</p><span class="more">Czytaj artykuł <span class="ring sm"></span></span></div></a></div>
  </div>
 </section>
 <section class="cta-band">
@@ -488,11 +498,11 @@ label small{font-weight:400;color:var(--m)}
    </div>
    <div class="fcol fusl">
     <h2>Oferta</h2>
-    <ul><li><a href="../oferta/konsultacja-logopedyczna.html">Konsultacja logopedyczna</a></li><li><a href="../oferta/diagnoza-logopedyczna.html">Diagnoza logopedyczna</a></li><li><a href="../oferta/terapia-jakania.html">Terapia jąkania</a></li><li><a href="../oferta/wady-wymowy.html">Wady wymowy</a></li><li><a href="../oferta/opozniony-rozwoj-mowy.html">Opóźniony rozwój mowy</a></li><li><a href="../oferta/afazja.html">Afazja</a></li><li><a href="../oferta/autyzm.html">Autyzm</a></li><li><a href="../oferta/mutyzm.html">Mutyzm</a></li><li><a href="../oferta/terapia-mowy-w-niepelnosprawnosci.html">Terapia mowy w niepełnosprawności</a></li></ul>
+    <ul><li><a href="../oferta/konsultacja-logopedyczna.html">Konsultacja logopedyczna</a></li><li><a href="../oferta/diagnoza-logopedyczna.html">Diagnoza logopedyczna</a></li><li><a href="../oferta/terapia-jakania.html">Terapia jąkania</a></li><li><a href="../oferta/sygmatyzm.html">Sygmatyzm</a></li><li><a href="../oferta/opozniony-rozwoj-mowy.html">Opóźniony rozwój mowy</a></li><li><a href="../oferta/afazja.html">Afazja</a></li><li><a href="../oferta/autyzm.html">Autyzm</a></li><li><a href="../oferta/mutyzm.html">Mutyzm</a></li><li><a href="../oferta/terapia-mowy-w-niepelnosprawnosci.html">Terapia mowy w niepełnosprawności</a></li></ul>
    </div>
    <div class="fcol">
     <h2>Na stronie</h2>
-    <ul><li><a href="../o-mnie.html">O mnie</a></li><li><a href="../galeria.html">Galeria</a></li><li><a href="../artykuly/">Artykuły</a></li><li><a href="../kontakt.html">Kontakt</a></li><li><a href="../polityka-prywatnosci.html">Polityka prywatności</a></li></ul>
+    <ul><li><a href="../o-mnie.html">O mnie</a></li><li><a href="../galeria.html">Galeria</a></li><li><a href="../artykuly/">Artykuły</a></li><li><a href="../materialy.html">Materiały do pobrania</a></li><li><a href="../kontakt.html">Kontakt</a></li><li><a href="../polityka-prywatnosci.html">Polityka prywatności</a></li></ul>
    </div>
   </div>
   <div class="bot">
