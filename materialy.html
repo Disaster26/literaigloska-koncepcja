@@ -383,11 +383,33 @@ label small{font-weight:400;color:var(--m)}
 .mat-lista{list-style:none;margin:0;padding:0;display:grid;gap:16px}
 .mat,.mat-pusto{display:flex;align-items:center;gap:22px;padding:24px 26px;border:1px solid #e3e5f2;border-radius:18px;background:#fff}
 .mat div,.mat-pusto div{flex:1}
-.mat h2,.mat-pusto h2{font-size:1.25rem;margin:0 0 6px}
+.mat h2,.mat-pusto h2,.mat h3,.mat-pusto h3{font-size:1.25rem;line-height:1.3;margin:0 0 6px;color:var(--g)}
 .mat p,.mat-pusto p{margin:0;color:var(--m)}
 .mat-ik{flex:none;width:58px;height:70px;border-radius:10px;background:#ED0D0D;color:#fff;display:grid;place-items:center;font-weight:800;font-size:15px;letter-spacing:.5px}
 .mat .btn small{font-weight:500;opacity:.8}
 @media (max-width:640px){.mat{flex-wrap:wrap}.mat .btn{width:100%;justify-content:center}}
+/* materiały: zakładki kategorii */
+.mat-tabs{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 28px}
+.mat-tabs[hidden]{display:none}
+.mt{display:inline-flex;align-items:center;gap:10px;font:inherit;font-size:16px;font-weight:600;line-height:1.25;text-align:left;padding:11px 18px;border:1.5px solid #d5d9ea;border-radius:999px;background:#fff;color:var(--g);cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.mt:hover{border-color:var(--g)}
+.mt[aria-selected=true]{background:var(--g);border-color:var(--g);color:#fff}
+.mt:focus-visible{outline:3px solid var(--r);outline-offset:2px}
+.mt-n{flex:none;min-width:26px;height:24px;padding:0 8px;border-radius:12px;background:var(--s);color:var(--g);font-size:13px;font-weight:700;display:inline-grid;place-items:center}
+.mt[aria-selected=true] .mt-n{background:rgba(255,255,255,.2);color:#fff}
+.mt-pusta{color:var(--m)}
+.mt-n.mt-wk{background:transparent;border:1px dashed #9aa0bd;color:var(--m);font-weight:600}
+.mt-pusta[aria-selected=true] .mt-wk{border-color:rgba(255,255,255,.6);color:#fff}
+.mpanel+.mpanel{margin-top:44px}
+.mt-on .mpanel+.mpanel{margin-top:0}
+.mp-h{font-size:clamp(24px,3vw,30px);margin:0 0 18px}
+.mt-on .mp-h{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.mpanel:focus{outline:none}
+.mpanel:focus-visible{outline:2px solid var(--g);outline-offset:6px;border-radius:12px}
+.mt-on .mpanel{animation:mpIn .25s ease-out}
+@keyframes mpIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.mt-on .mpanel{animation:none}.mt{transition:none}}
+@media (max-width:640px){.mat-tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px}.mt{justify-content:space-between;padding:10px 12px 10px 14px;font-size:15px;border-radius:14px;min-height:52px}}
 /* menu z zakładką Materiały do pobrania: bez łamania na węższych ekranach */
 @media (min-width:981px){.nav a{white-space:nowrap}}
 @media (min-width:981px) and (max-width:1140px){.nav{gap:15px}.nav a{font-size:15px}.nav .btn{padding-left:14px;padding-right:14px}}
@@ -440,11 +462,41 @@ label small{font-weight:400;color:var(--m)}
   </div>
  </div>
 </section>
-<section>
+<section class="mat-sek">
  <div class="wrap">
-  <ul class="mat-lista"><li class="mat"><span class="mat-ik" aria-hidden="true">PDF</span><div><h2>Dziecko w normie rozwojowej</h2><p>Zestawienie kolejnych etapów rozwoju mowy: od pierwszego krzyku po pierwsze lata życia.</p></div><a class="btn btn-g" href="materialy/dziecko-w-normie-rozwojowej.pdf" download>Pobierz PDF <small>(192 KB)</small></a></li><li class="mat"><span class="mat-ik" aria-hidden="true">PDF</span><div><h2>Podróż Pana Żółwia przez Las Spokoju</h2><p>Tekst do czytania w zwolnionym tempie, z pauzami na oddech. Ćwiczenie oddechowe i kontroli tempa mowy.</p></div><a class="btn btn-g" href="materialy/tekst-do-czytania-oddechowego-pan-zolw.pdf" download>Pobierz PDF <small>(32 KB)</small></a></li><li class="mat"><span class="mat-ik" aria-hidden="true">PDF</span><div><h2>Czytanie z zakazem</h2><p>Zestaw opowiadań do ćwiczenia „czytania z zakazem”, każde z inną zasadą. Praca nad koncentracją, płynnością, tempem czytania i samokontrolą.</p></div><a class="btn btn-g" href="materialy/czytanie-z-zakazem.pdf" download>Pobierz PDF <small>(109 KB)</small></a></li><li class="mat"><span class="mat-ik" aria-hidden="true">PDF</span><div><h2>80 pytań z przymrużeniem oka, klasa 7-8</h2><p>Luźne, zabawne pytania do spontanicznej rozmowy. Terapia podtrzymująca rozwój mowy w klasach 7-8 szkoły podstawowej.</p></div><a class="btn btn-g" href="materialy/80-pytan-z-przymruzeniem-oka-klasa-7-8.pdf" download>Pobierz PDF <small>(98 KB)</small></a></li><li class="mat"><span class="mat-ik" aria-hidden="true">PDF</span><div><h2>Głoski [S] i [Z]</h2><p>Zdania z wyrazami na głoskę „s” i „z”, oznaczone kolorami. Do czytania wolno, sylabami lub z kontrolą tempa.</p></div><a class="btn btn-g" href="materialy/gloski-s-i-z-cwiczenie-czytania.pdf" download>Pobierz PDF <small>(49 KB)</small></a></li><li class="mat"><span class="mat-ik" aria-hidden="true">PDF</span><div><h2>Czarny Czart i Cztery Czucze</h2><p>Opowiadanie z mocnym nagromadzeniem głoski [cz], trudny komplikator do ćwiczeń artykulacji.</p></div><a class="btn btn-g" href="materialy/czarny-czart-i-cztery-czucze-gloska-cz.pdf" download>Pobierz PDF <small>(44 KB)</small></a></li><li class="mat"><span class="mat-ik" aria-hidden="true">PDF</span><div><h2>50 tematów rozmów z nastolatkiem</h2><p>Proste, przyjazne pytania na start rozmowy: codzienność, zainteresowania, emocje. Dla rodziców i terapeutów.</p></div><a class="btn btn-g" href="materialy/50-tematow-rozmow-z-nastolatkiem.pdf" download>Pobierz PDF <small>(20 KB)</small></a></li><li class="mat"><span class="mat-ik" aria-hidden="true">PDF</span><div><h2>Afazja poudarowa: prawda czy fałsz</h2><p>Karta pracy: ocena prawdziwości zdań. Ćwiczenie rozumienia w afazji poudarowej.</p></div><a class="btn btn-g" href="materialy/afazja-prawda-czy-falsz.pdf" download>Pobierz PDF <small>(60 KB)</small></a></li><li class="mat"><span class="mat-ik" aria-hidden="true">PDF</span><div><h2>Afazja poudarowa: zdania logiczne i nielogiczne</h2><p>Karta pracy, poziom umiarkowany: rozpoznawanie nielogicznych zdań i proponowanie poprawek.</p></div><a class="btn btn-g" href="materialy/afazja-zdania-logiczne-i-nielogiczne.pdf" download>Pobierz PDF <small>(51 KB)</small></a></li><li class="mat"><span class="mat-ik" aria-hidden="true">PDF</span><div><h2>Afazja poudarowa: rozumienie zdania</h2><p>Karta pracy, poziom umiarkowany: krótkie zdania z pytaniami sprawdzającymi rozumienie.</p></div><a class="btn btn-g" href="materialy/afazja-rozumienie-zdania.pdf" download>Pobierz PDF <small>(53 KB)</small></a></li><li class="mat"><span class="mat-ik" aria-hidden="true">PDF</span><div><h2>Afazja poudarowa: bliskoznaczność wyrazów</h2><p>Karta pracy: wyrazy bliskoznaczne do wesołego, smutnego, dużego, małego i innych pojęć.</p></div><a class="btn btn-g" href="materialy/afazja-bliskoznacznosc-wyrazow.pdf" download>Pobierz PDF <small>(44 KB)</small></a></li></ul>
+  <div class="mat-tabs" role="tablist" aria-label="Kategorie materiałów" hidden><button type="button" role="tab" class="mt" id="tab-afazja-poudarowa" aria-controls="afazja-poudarowa" aria-selected="true" tabindex="0">Afazja poudarowa<span class="mt-n">4</span></button><button type="button" role="tab" class="mt mt-pusta" id="tab-afazja-u-dzieci" aria-controls="afazja-u-dzieci" aria-selected="false" tabindex="-1">Afazja u dzieci<span class="mt-n mt-wk">wkrótce</span></button><button type="button" role="tab" class="mt" id="tab-dla-dzieci-i-mlodziezy" aria-controls="dla-dzieci-i-mlodziezy" aria-selected="false" tabindex="-1">Dla dzieci i młodzieży<span class="mt-n">4</span></button><button type="button" role="tab" class="mt" id="tab-nieplynnosc-mowy" aria-controls="nieplynnosc-mowy" aria-selected="false" tabindex="-1">Niepłynność mowy<span class="mt-n">1</span></button><button type="button" role="tab" class="mt mt-pusta" id="tab-opozniony-rozwoj-mowy" aria-controls="opozniony-rozwoj-mowy" aria-selected="false" tabindex="-1">Opóźniony rozwój mowy<span class="mt-n mt-wk">wkrótce</span></button><button type="button" role="tab" class="mt" id="tab-sygmatyzm" aria-controls="sygmatyzm" aria-selected="false" tabindex="-1">Sygmatyzm<span class="mt-n">2</span></button></div>
+  <div class="mpanel" id="afazja-poudarowa" role="tabpanel" aria-labelledby="tab-afazja-poudarowa" tabindex="0"><h2 class="mp-h">Afazja poudarowa</h2><ul class="mat-lista"><li class="mat"><span class="mat-ik" aria-hidden="true">PDF</span><div><h3>Afazja poudarowa: bliskoznaczność wyrazów</h3><p>Karta pracy: wyrazy bliskoznaczne do wesołego, smutnego, dużego, małego i innych pojęć.</p></div><a class="btn btn-g" href="materialy/afazja-bliskoznacznosc-wyrazow.pdf" target="_blank" rel="noopener">Pobierz PDF <small>(44 KB)</small></a></li><li class="mat"><span class="mat-ik" aria-hidden="true">PDF</span><div><h3>Afazja poudarowa: prawda czy fałsz</h3><p>Karta pracy: ocena prawdziwości zdań. Ćwiczenie rozumienia w afazji poudarowej.</p></div><a class="btn btn-g" href="materialy/afazja-prawda-czy-falsz.pdf" target="_blank" rel="noopener">Pobierz PDF <small>(60 KB)</small></a></li><li class="mat"><span class="mat-ik" aria-hidden="true">PDF</span><div><h3>Afazja poudarowa: rozumienie zdania</h3><p>Karta pracy, poziom umiarkowany: krótkie zdania z pytaniami sprawdzającymi rozumienie.</p></div><a class="btn btn-g" href="materialy/afazja-rozumienie-zdania.pdf" target="_blank" rel="noopener">Pobierz PDF <small>(53 KB)</small></a></li><li class="mat"><span class="mat-ik" aria-hidden="true">PDF</span><div><h3>Afazja poudarowa: zdania logiczne i nielogiczne</h3><p>Karta pracy, poziom umiarkowany: rozpoznawanie nielogicznych zdań i proponowanie poprawek.</p></div><a class="btn btn-g" href="materialy/afazja-zdania-logiczne-i-nielogiczne.pdf" target="_blank" rel="noopener">Pobierz PDF <small>(51 KB)</small></a></li></ul></div>
+  <div class="mpanel" id="afazja-u-dzieci" role="tabpanel" aria-labelledby="tab-afazja-u-dzieci" tabindex="0"><h2 class="mp-h">Afazja u dzieci</h2><div class="mat-pusto"><span class="mat-ik" aria-hidden="true">PDF</span><div><h3>Materiały wkrótce</h3><p>Przygotowuję pliki PDF z tej kategorii. Pojawią się tutaj niebawem.</p></div></div></div>
+  <div class="mpanel" id="dla-dzieci-i-mlodziezy" role="tabpanel" aria-labelledby="tab-dla-dzieci-i-mlodziezy" tabindex="0"><h2 class="mp-h">Dla dzieci i młodzieży</h2><ul class="mat-lista"><li class="mat"><span class="mat-ik" aria-hidden="true">PDF</span><div><h3>50 tematów rozmów z nastolatkiem</h3><p>Proste, przyjazne pytania na start rozmowy: codzienność, zainteresowania, emocje. Dla rodziców i terapeutów.</p></div><a class="btn btn-g" href="materialy/50-tematow-rozmow-z-nastolatkiem.pdf" target="_blank" rel="noopener">Pobierz PDF <small>(20 KB)</small></a></li><li class="mat"><span class="mat-ik" aria-hidden="true">PDF</span><div><h3>80 pytań z przymrużeniem oka, klasa 7-8</h3><p>Luźne, zabawne pytania do spontanicznej rozmowy. Terapia podtrzymująca rozwój mowy w klasach 7-8 szkoły podstawowej.</p></div><a class="btn btn-g" href="materialy/80-pytan-z-przymruzeniem-oka-klasa-7-8.pdf" target="_blank" rel="noopener">Pobierz PDF <small>(98 KB)</small></a></li><li class="mat"><span class="mat-ik" aria-hidden="true">PDF</span><div><h3>Czytanie z zakazem</h3><p>Zestaw opowiadań do ćwiczenia „czytania z zakazem”, każde z inną zasadą. Praca nad koncentracją, płynnością, tempem czytania i samokontrolą.</p></div><a class="btn btn-g" href="materialy/czytanie-z-zakazem.pdf" target="_blank" rel="noopener">Pobierz PDF <small>(109 KB)</small></a></li><li class="mat"><span class="mat-ik" aria-hidden="true">PDF</span><div><h3>Dziecko w normie rozwojowej</h3><p>Zestawienie kolejnych etapów rozwoju mowy: od pierwszego krzyku po pierwsze lata życia.</p></div><a class="btn btn-g" href="materialy/dziecko-w-normie-rozwojowej.pdf" target="_blank" rel="noopener">Pobierz PDF <small>(192 KB)</small></a></li></ul></div>
+  <div class="mpanel" id="nieplynnosc-mowy" role="tabpanel" aria-labelledby="tab-nieplynnosc-mowy" tabindex="0"><h2 class="mp-h">Niepłynność mowy</h2><ul class="mat-lista"><li class="mat"><span class="mat-ik" aria-hidden="true">PDF</span><div><h3>Podróż Pana Żółwia przez Las Spokoju</h3><p>Tekst do czytania w zwolnionym tempie, z pauzami na oddech. Ćwiczenie oddechowe i kontroli tempa mowy.</p></div><a class="btn btn-g" href="materialy/tekst-do-czytania-oddechowego-pan-zolw.pdf" target="_blank" rel="noopener">Pobierz PDF <small>(32 KB)</small></a></li></ul></div>
+  <div class="mpanel" id="opozniony-rozwoj-mowy" role="tabpanel" aria-labelledby="tab-opozniony-rozwoj-mowy" tabindex="0"><h2 class="mp-h">Opóźniony rozwój mowy</h2><div class="mat-pusto"><span class="mat-ik" aria-hidden="true">PDF</span><div><h3>Materiały wkrótce</h3><p>Przygotowuję pliki PDF z tej kategorii. Pojawią się tutaj niebawem.</p></div></div></div>
+  <div class="mpanel" id="sygmatyzm" role="tabpanel" aria-labelledby="tab-sygmatyzm" tabindex="0"><h2 class="mp-h">Sygmatyzm</h2><ul class="mat-lista"><li class="mat"><span class="mat-ik" aria-hidden="true">PDF</span><div><h3>Czarny Czart i Cztery Czucze</h3><p>Opowiadanie z mocnym nagromadzeniem głoski [cz], trudny komplikator do ćwiczeń artykulacji.</p></div><a class="btn btn-g" href="materialy/czarny-czart-i-cztery-czucze-gloska-cz.pdf" target="_blank" rel="noopener">Pobierz PDF <small>(44 KB)</small></a></li><li class="mat"><span class="mat-ik" aria-hidden="true">PDF</span><div><h3>Głoski [S] i [Z]</h3><p>Zdania z wyrazami na głoskę „s” i „z”, oznaczone kolorami. Do czytania wolno, sylabami lub z kontrolą tempa.</p></div><a class="btn btn-g" href="materialy/gloski-s-i-z-cwiczenie-czytania.pdf" target="_blank" rel="noopener">Pobierz PDF <small>(49 KB)</small></a></li></ul></div>
  </div>
 </section>
+<script>
+(function(){
+ var tl=document.querySelector('.mat-tabs');if(!tl)return;
+ var tabs=[].slice.call(tl.querySelectorAll('[role=tab]'));
+ function wybierz(t,fokus,hash){
+  tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on});
+  if(fokus)t.focus();
+  if(hash&&history.replaceState)history.replaceState(null,'','#'+t.getAttribute('aria-controls'));
+ }
+ tl.hidden=false;tl.parentNode.classList.add('mt-on');
+ var h=location.hash.slice(1),start=tabs.filter(function(x){return x.getAttribute('aria-controls')===h})[0]||tabs.filter(function(x){return x.getAttribute('aria-selected')==='true'})[0];
+ wybierz(start,false,false);
+ tabs.forEach(function(t,i){
+  t.addEventListener('click',function(){wybierz(t,false,true)});
+  t.addEventListener('keydown',function(e){
+   var n=null;
+   if(e.key==='ArrowRight'||e.key==='ArrowDown')n=tabs[(i+1)%tabs.length];
+   else if(e.key==='ArrowLeft'||e.key==='ArrowUp')n=tabs[(i-1+tabs.length)%tabs.length];
+   else if(e.key==='Home')n=tabs[0];else if(e.key==='End')n=tabs[tabs.length-1];
+   if(n){e.preventDefault();wybierz(n,true,true)}
+  });
+ });
+})();
+</script>
 <section class="cta-band">
  <div class="wrap cb">
   <div><h2>Umów konsultację</h2><p>Najszybciej telefonicznie. Można też napisać, odpowiem i zaproponuję termin w gabinecie albo online.</p></div>
