@@ -414,6 +414,19 @@ label small{font-weight:400;color:var(--m)}
 /* menu z zakładką Materiały do pobrania: bez łamania na węższych ekranach */
 @media (min-width:981px){.nav a{white-space:nowrap}}
 @media (min-width:981px) and (max-width:1140px){.nav{gap:15px}.nav a{font-size:15px}.nav .btn{padding-left:14px;padding-right:14px}}
+/* materiały: obrazy w terapii (siatka miniatur) */
+.obr-siatka{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,220px));gap:22px}
+.obr{display:flex;flex-direction:column;height:100%;border:1px solid #e3e5f2;border-radius:16px;background:#fff;color:var(--g);text-decoration:none;overflow:hidden;transition:border-color .2s,box-shadow .2s,transform .2s}
+.obr-im{display:block;background:var(--s);border-bottom:1px solid #e3e5f2}
+.obr-im img{display:block;width:100%;height:auto}
+.obr-tx{display:flex;flex-direction:column;gap:2px;padding:12px 14px 14px}
+.obr-tx b{font-size:1.05rem;line-height:1.3}
+.obr-tx small{color:var(--m);font-size:14px;font-weight:500}
+.obr:hover{border-color:var(--g);box-shadow:0 10px 26px rgba(0,2,129,.12);transform:translateY(-2px)}
+.obr:hover small{color:var(--r2)}
+.obr:focus-visible{outline:3px solid var(--r);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.obr{transition:none}.obr:hover{transform:none}}
+@media (max-width:640px){.obr-siatka{grid-template-columns:1fr 1fr;gap:12px}.obr-tx{padding:10px 12px 12px}.obr-tx b{font-size:1rem}.obr-tx small{font-size:13px}}
 
 </style>
 <style>
